@@ -1,15 +1,64 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title></title>
-  </head>
-  <body>
-    <h3>Hobbies</h3>
-    <ol type='i'>
-      <li>Listening to Music</li>
-      <li>Watch News</li>
-      <li>Cycling</li>
-    </ol>
-  </body>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hobbies and personal interests of Rahul Gupta.">
+  <title>Hobbies — Rahul Gupta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Rahul Gupta</a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link" href="hobbies.html" aria-current="page">Hobbies</a>
+        <a class="nav-link" href="contactdetails.html">Contact</a>
+      </div>
+    </nav>
+
+    <main class="sheet">
+      <header class="page-header">
+        <h1>Hobbies</h1>
+        <p>A few things I enjoy outside of work.</p>
+      </header>
+
+      <section class="section" aria-label="List of hobbies">
+        <ol class="hobbies-list" type="i">
+          <li class="hobby-item">
+            <span class="hobby-index" aria-hidden="true">i</span>
+            <span class="hobby-label">Listening to Music</span>
+          </li>
+          <li class="hobby-item">
+            <span class="hobby-index" aria-hidden="true">ii</span>
+            <span class="hobby-label">Watching News</span>
+          </li>
+          <li class="hobby-item">
+            <span class="hobby-index" aria-hidden="true">iii</span>
+            <span class="hobby-label">Cycling</span>
+          </li>
+        </ol>
+
+        <div class="profile-actions">
+          <a class="btn btn-secondary" href="index.html">&larr; Back to CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Rahul Gupta</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="contactdetails.html">Contact Me</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
 </html>

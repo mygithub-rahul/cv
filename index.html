@@ -1,85 +1,167 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
-  <title>Rahul's Personal Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal CV of Rahul Gupta, Sr Engineer, Software at TMUS Global Solutions.">
+  <title>Rahul Gupta — Personal CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <table cellspacing="20">
-    <tr>
-      <td> <img src="Images/photo.png" alt="Profile photo of Rahul" idth="200" height="200" /></td>
-      <td>
-        <h1>Rahul Gupta</h1>
-        <p><em>System Engineer <strong><a href="https://www.tcs.com/">TCS Digital</a></strong>.</em></p>
-        <p>This is Rahul Gupta. I have done my bachelors in Electrical and Electronics Engieering from <Strong><a href="https://vit.ac.in/">VIT Vellore</a>(2017-2021)</Strong>.
-          <br />
-          For past 1 year I am working in <strong>TCS Digital</strong>. My role is Support Engineer in <a href="https://www.salesforce.com/in/">Salesforce.</a>
-        </p>
-      </td>
-    </tr>
-  </table>
+  <div class="container">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Rahul Gupta</a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html" aria-current="page">Overview</a>
+        <a class="nav-link" href="hobbies.html">Hobbies</a>
+        <a class="nav-link" href="contactdetails.html">Contact</a>
+      </div>
+    </nav>
 
+    <main class="sheet">
+      <header class="profile-header">
+        <div class="avatar-wrap">
+          <img class="avatar" src="Images/Photo.png" alt="Profile photo of Rahul Gupta" width="136" height="136">
+        </div>
+        <div class="profile-info">
+          <h1>Rahul Gupta</h1>
+          <p class="profile-role">Sr Engineer, Software · <strong>TMUS Global Solutions</strong></p>
+          <p class="profile-bio">
+            Bachelor's in Electrical and Electronics Engineering from
+            <strong><a href="https://vit.ac.in/" target="_blank" rel="noopener noreferrer">VIT Vellore</a> (2017–2021)</strong>.
+            Currently working as a <strong>Sr Engineer, Software</strong> at <strong>TMUS Global Solutions</strong>
+            (TMUS India Private Ltd.). Previously worked at
+            <strong><a href="https://www.tcs.com/" target="_blank" rel="noopener noreferrer">TCS Digital</a></strong>
+            as a Support Engineer in <a href="https://www.salesforce.com/in/" target="_blank" rel="noopener noreferrer">Salesforce</a>.
+          </p>
+          <div class="profile-actions">
+            <a class="btn btn-primary" href="contactdetails.html">Contact Me</a>
+            <a class="btn btn-secondary" href="hobbies.html">My Hobbies</a>
+            <button class="btn btn-secondary" type="button" id="print-btn">Print CV</button>
+          </div>
+        </div>
+      </header>
 
-  <hr size="3" noshade />
-  <h3>My Education</h3>
-  <ul>
-    <li><a href="https://vit.ac.in/">VIT University,Vellore</a></li>
-    <li><a href="http://nirmavidyavihar.co.in/">Nirma Vidhyavihar,Ahmedabad</a></li>
-    <li><a href="https://zydusschool.org/">Zydus School,Ahmedabad</a></li>
-  </ul>
-  <hr size="3" noshade />
-  <h3>Work Experience</h3>
-  <table border="1">
-    <thead>
-      <th>Dates</th>
-      <th>Work</th>
-    </thead>
-    <tbody>
-      <tr>
-        <td>2021-Present</td>
-        <td>Support Engineer Salesforce</td>
-      </tr>
-      <tr>
-        <td>2020-2021</td>
-        <td>Intern at XYZ Ltd</td>
-      </tr>
-    </tbody>
-  </table>
-  <hr size="3" noshade />
-  <h3>Skills</h3>
-  <table cellspacing="5">
-    <tr>
-      <td>
-        <table cellspacing="10">
-          <tr>
-            <td>HTML5</td>
-            <td>⭐️⭐️⭐️⭐️⭐️</td>
-          </tr>
-          <tr>
-            <td>CSS</td>
-            <td>⭐️⭐️⭐️⭐️⭐️</td>
-          </tr>
+      <section class="section" aria-labelledby="experience-heading">
+        <h2 class="section-title" id="experience-heading">Work Experience</h2>
+        <table class="experience-table">
+          <thead>
+            <tr>
+              <th scope="col">Dates</th>
+              <th scope="col">Work</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="experience-dates">Dec 2025 – Present</td>
+              <td>
+                <span class="experience-role">Sr Engineer, Software</span>
+                <span class="experience-org">TMUS Global Solutions (TMUS India Private Ltd.)</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="experience-dates">2021 – 2025</td>
+              <td>
+                <span class="experience-role">Support Engineer, Salesforce</span>
+                <span class="experience-org">TCS Digital</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="experience-dates">2020 – 2021</td>
+              <td>
+                <span class="experience-role">Intern</span>
+                <span class="experience-org">XYZ Ltd</span>
+              </td>
+            </tr>
+          </tbody>
         </table>
-      </td>
-      <td>
-        <table cellspacing="10">
-          <tr>
-            <td>DSA</td>
-            <td>⭐️⭐️⭐️⭐️</td>
-          </tr>
-          <tr>
-            <td>Javascript</td>
-            <td>⭐️⭐️⭐️</td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-  </table>
-  <hr size="3" noshade />
-  <h3><a href="hobbies.html">My Hobbies</a></h3>
-  <h3><a href="contactdetails.html">Contact Me</a></h3>
+      </section>
+
+      <section class="section" aria-labelledby="education-heading">
+        <h2 class="section-title" id="education-heading">Education</h2>
+        <ul class="education-list">
+          <li class="education-item">
+            <a class="education-school" href="https://vit.ac.in/" target="_blank" rel="noopener noreferrer">VIT University, Vellore</a>
+            <span class="education-meta">B.Tech, Electrical &amp; Electronics Engineering (2017–2021)</span>
+          </li>
+          <li class="education-item">
+            <a class="education-school" href="http://nirmavidyavihar.co.in/" target="_blank" rel="noopener noreferrer">Nirma Vidyavihar, Ahmedabad</a>
+            <span class="education-meta">Schooling</span>
+          </li>
+          <li class="education-item">
+            <a class="education-school" href="https://zydusschool.org/" target="_blank" rel="noopener noreferrer">Zydus School, Ahmedabad</a>
+            <span class="education-meta">Schooling</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="skills-heading">
+        <h2 class="section-title" id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <span class="skill-name">HTML5</span>
+            <div class="skill-rating" role="img" aria-label="5 out of 5">
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">DSA</span>
+            <div class="skill-rating" role="img" aria-label="4 out of 5">
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot"></span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">CSS</span>
+            <div class="skill-rating" role="img" aria-label="5 out of 5">
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+            </div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-rating" role="img" aria-label="3 out of 5">
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot filled"></span>
+              <span class="rating-dot"></span>
+              <span class="rating-dot"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Rahul Gupta</span>
+      <div class="footer-links">
+        <a href="hobbies.html">My Hobbies</a>
+        <a href="contactdetails.html">Contact Me</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const printBtn = document.getElementById("print-btn");
+    if (printBtn) {
+      printBtn.addEventListener("click", () => window.print());
+    }
+  </script>
 </body>
 
 </html>

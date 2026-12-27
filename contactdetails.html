@@ -1,38 +1,146 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title></title>
-  </head>
-  <body>
-    <h3>Contact Details</h3>
-    <ol>
-      <li>Email:rg681999@gmail.com</li>
-      <li>Phone:+919773473853</li>
-    </ol>
-    <form action="mailto:rg681999@gmail.com" method="post" enctype="text/plain">
-      <table>
-        <tr>
-          <td><label>Name:</label></td>
-          <td><input type="text" name="" value=""></td>
-        </tr>
-        <tr>
-          <td><label>Your Email:</label></td>
-          <td><input type="email" name="" value=""></td>
-        </tr>
-        <tr>
-          <td><label>Your DOB:</label></td>
-          <td><input type="date" name="" value=""></td>
-        </tr>
-        <tr>
-          <td><label>Your Message:</label></td>
-          <td><textarea name="name" rows="3" cols="16"></textarea></td>
-        </tr>
-        <tr>
-          <td><input type="submit"></td>
-        </tr>
+<html lang="en">
 
-      </table>
-    </form>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact details and message form for Rahul Gupta.">
+  <title>Contact — Rahul Gupta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Rahul Gupta</a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link" href="hobbies.html">Hobbies</a>
+        <a class="nav-link" href="contactdetails.html" aria-current="page">Contact</a>
+      </div>
+    </nav>
+
+    <main class="sheet">
+      <header class="page-header">
+        <h1>Contact Details</h1>
+        <p>Reach out directly or send a message using your email client.</p>
+      </header>
+
+      <section class="section" aria-label="Contact options and form">
+        <div class="contact-layout">
+          <div>
+            <h2 class="section-title">Direct Contact</h2>
+            <div class="contact-cards">
+              <div class="contact-card">
+                <span class="contact-card-label">Email</span>
+                <div class="contact-card-row">
+                  <a class="contact-card-value" href="mailto:rg681999@gmail.com">rg681999@gmail.com</a>
+                  <button class="copy-btn" type="button" data-copy="rg681999@gmail.com">Copy</button>
+                </div>
+              </div>
+              <div class="contact-card">
+                <span class="contact-card-label">Phone</span>
+                <div class="contact-card-row">
+                  <a class="contact-card-value" href="tel:+919773473853">+91 97734 73853</a>
+                  <button class="copy-btn" type="button" data-copy="+919773473853">Copy</button>
+                </div>
+              </div>
+            </div>
+            <p class="contact-note">
+              Submitting the form opens a pre-filled draft in your default email app because this is a static site.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="section-title">Send a Message</h2>
+            <form class="contact-form" id="contact-form" action="mailto:rg681999@gmail.com" method="post" enctype="text/plain">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" type="text" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Your Email</label>
+                <input id="contact-email" type="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-dob">Your Date of Birth (optional)</label>
+                <input id="contact-dob" type="date" name="dob">
+              </div>
+              <div class="form-field">
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              </div>
+              <div>
+                <button class="btn btn-primary" type="submit">Open Email Draft</button>
+              </div>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+
+        <div class="profile-actions">
+          <a class="btn btn-secondary" href="index.html">&larr; Back to CV</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Rahul Gupta</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="hobbies.html">My Hobbies</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const copyButtons = document.querySelectorAll("[data-copy]");
+    copyButtons.forEach((button) => {
+      button.addEventListener("click", async () => {
+        const value = button.getAttribute("data-copy");
+        try {
+          await navigator.clipboard.writeText(value);
+          const original = button.textContent;
+          button.textContent = "Copied";
+          setTimeout(() => {
+            button.textContent = original;
+          }, 1500);
+        } catch {
+          button.textContent = "Select text";
+        }
+      });
+    });
+
+    const form = document.getElementById("contact-form");
+    const statusEl = document.getElementById("form-status");
+    if (form) {
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const data = new FormData(form);
+        const name = (data.get("name") || "").toString().trim();
+        const email = (data.get("email") || "").toString().trim();
+        const dob = (data.get("dob") || "").toString().trim();
+        const message = (data.get("message") || "").toString().trim();
+
+        const lines = [`Name: ${name}`, `Email: ${email}`];
+        if (dob) {
+          lines.push(`Date of Birth: ${dob}`);
+        }
+        lines.push("", message);
+
+        const subject = encodeURIComponent(`CV Contact from ${name || "Visitor"}`);
+        const body = encodeURIComponent(lines.join("\n"));
+        window.location.href = `mailto:rg681999@gmail.com?subject=${subject}&body=${body}`;
+
+        if (statusEl) {
+          statusEl.textContent = "Opening your email client with the pre-filled message...";
+        }
+      });
+    }
+  </script>
+</body>
+
 </html>
